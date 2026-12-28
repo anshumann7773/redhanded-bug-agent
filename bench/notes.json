@@ -1,0 +1,34 @@
+{
+  "pypa__twine-1309": {
+    "kind": "unsaid",
+    "text": "The crash is gone. The maintainers print \"Unknown Status\" for a code that Python doesn't know, and their test checks these exact words. The report doesn't mention them, and both agents chose others."
+  },
+  "astronomy-commons__hats-648": {
+    "kind": "unsaid",
+    "text": "The new function gives the right numbers. The maintainers' version also refuses a catalog without a sky map, with a message of its own. The report doesn't ask for that."
+  },
+  "allenneuraldynamics__aind-data-schema-1677": {
+    "kind": "unsaid",
+    "text": "The report asks for a sensible default unit. Both agents always fill it in, the maintainers only when a value is given. The report doesn't say which."
+  },
+  "scipp__plopp-513": {
+    "kind": "unsaid",
+    "text": "The two settings from the report now work. The maintainers changed the settings for the other axis in the same way, and their test checks those too. The report doesn't mention them."
+  },
+  "psd-tools__psd-tools-593": {
+    "kind": "missed",
+    "text": "The fix makes the reported file transparent and breaks an old test about saving colours. Redhanded runs only the eight test files that seem closest to the change, and this test was in another one."
+  },
+  "sciunto-org__python-bibtexparser-515": {
+    "kind": "missed",
+    "text": "Titles with an @ sign work now. But a new entry that starts on an indented line after a broken one is no longer found. Neither agent tried that."
+  },
+  "tobymao__sqlglot-7187": {
+    "kind": "missed",
+    "text": "The query can be read now, but sqlglot writes it back with two parts in the wrong order. Both tests only checked the reading."
+  },
+  "pypa__build-1027": {
+    "kind": "missed",
+    "text": "The wrong version is noticed now. But the right one isn't accepted either: for a package installed from git, Python stores the address without the \"git+\" in front, and the fix compares both letter by letter. Both tests only checked the wrong version."
+  }
+}
