@@ -89,4 +89,4 @@ pytest = "python -m pytest"
 - [How the benchmark works, and all numbers](docs/benchmark.md)
 - [What I learned from the cases](docs/lessons.md)
 
-I built this project with the help of an AI coding assistant.
+Built with help from AI tools.
