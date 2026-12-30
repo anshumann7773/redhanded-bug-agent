@@ -12,7 +12,7 @@ EMAIL = r"(?<![\\\w.+-])(?!git@)[\w.+-]+@(?!example\.|bar\.com)[\w-]+(?:\.[\w-]+
 
 def main():
     tasks = json.loads((HERE / "tasks.json").read_text())
-    notes = json.loads((HERE / "notes.json").read_text())  # written by hand, after reading the wrong cases
+    notes = json.loads((HERE / "notes.json").read_text())  # a judgement on each wrong case, made with AI help
     (DATA / "cases").mkdir(parents=True, exist_ok=True)
     for old in (DATA / "cases").glob("*.json"):
         old.unlink()

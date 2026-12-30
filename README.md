@@ -27,7 +27,7 @@ So I built an agent that isn't allowed to say it without evidence, and measured 
 The honest answer: so far, not much. The share of true claims is nearly the same, and with 25 bugs a gap this small means
 nothing. What the proof does give is something to check: every claim comes with two tests that failed before and pass now.
 
-The reason is more interesting than the score. I read every case where Redhanded had its proof and was still wrong. In
+The reason is more interesting than the score. Every case where Redhanded had its proof and was still wrong was gone through, with AI help. In
 4 of 8, the maintainers' tests ask for something that the bug report never mentions, so no test written from the report
 could have caught it. The others are real misses, and [each one is explained](https://anshumann7773.github.io/redhanded-bug-agent/).
 
@@ -82,7 +82,7 @@ pytest = "python -m pytest"
   Redhanded was wrong.
 - It runs only the eight existing test files that seem closest to the change, not the whole suite. In one case the fix
   broke a test in another file.
-- It writes about twice as much as a plain agent for each bug, and takes about three times as long.
+- It writes about twice as much as a plain agent for each bug, and takes about two and a half times as long.
 
 ## More
 

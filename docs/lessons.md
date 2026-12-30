@@ -54,7 +54,7 @@ After the repair, all rejected reports were checked again. No agent had worked o
 
 ## Check the cases that suit you, too
 
-When I read the wrong answers one by one, two of the plain agent's fixes had not failed a single test. They were marked
+When the wrong answers were checked one by one, two of the plain agent's fixes had not failed a single test. They were marked
 wrong because they "can't be applied". The mistake was mine. The sandbox on Colab leaves out the system folder `dev`,
 and it did so for every folder with that name, `docs/dev` in a project included. Those files looked as if the agent had
 deleted them. Redhanded was spared by luck, because it keeps only changes to code.

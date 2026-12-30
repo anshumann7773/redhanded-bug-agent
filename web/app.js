@@ -122,7 +122,7 @@ function front() {
 
     <section>
       <h2>Why two tests were not always enough</h2>
-      <p>I read every case where Redhanded had its proof and the maintainers' tests still said no. ${reasons()}</p>
+      <p>Every case where Redhanded had its proof and the maintainers' tests still said no was gone through, with AI help. ${reasons()}</p>
       ${misses()}
     </section>
 

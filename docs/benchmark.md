@@ -81,8 +81,8 @@ in those files breaks. "Can be trusted" is the share of right fixes among all th
 | Has to pass its own failing test | 20 | 10 | 10 | 50% |
 | Redhanded: also passes a second agent's test | 18 | 10 | 8 | 56% |
 
-A fix can also be right without a claim, when an agent ran out of turns or could not prove it. That happened 2 times with
-the plain agent and 1 times with Redhanded.
+A fix can also be right without a claim, when an agent ran out of turns or could not prove it. That happened twice with
+the plain agent and once with Redhanded.
 
 A typical bug (the median) took the plain agent 14 minutes and 13,165 written tokens, and Redhanded
 36 minutes and 25,885 tokens. Two bugs ran at the same time on one graphics card.
@@ -91,7 +91,7 @@ A typical bug (the median) took the plain agent 14 minutes and 13,165 written to
 
 - The maintainers' tests are strict in places. A fix can be sensible and still fail because the maintainers chose
   another message or another edge case. This makes both agents look worse than they are. For every wrong claim of
-  Redhanded, [notes.json](../bench/notes.json) says what I think went wrong. That is my own reading of the cases.
+  Redhanded, [notes.json](../bench/notes.json) says what probably went wrong. That is a judgement made with AI help, not the maintainers' word.
 - The model may have seen some of these projects during its training, perhaps even some fixes. Both agents
   would gain from that equally.
 - One run per report. The model's answers vary, so another run would move the numbers by a few cases.
